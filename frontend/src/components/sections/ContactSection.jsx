@@ -3,7 +3,7 @@ import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Textarea } from '../ui/textarea';
-import { toast } from '../ui/use-toast';
+import { toast } from '../../hooks/use-toast';
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
